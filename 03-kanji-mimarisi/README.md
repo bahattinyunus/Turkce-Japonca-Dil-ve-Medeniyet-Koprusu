@@ -11,7 +11,8 @@ Bu modül; Kanji karakterlerinin yapısal mantığını, **214 temel Kangxi radi
 | Dosya | Kapsam |
 | :--- | :--- |
 | [radikaller-rehberi.md](radikaller-rehberi.md) | 7 radikal pozisyonu, varyantlar ve **1'den 214'e tam Kangxi Radikal Tablosu** |
-| [jlpt-n5-kanji-listesi.md](jlpt-n5-kanji-listesi.md) | Tematik gruplanmış 103 temel N5 Kanji (On'yomi, Kun'yomi, radikal ipucu, örnek kelimeler) |
+| [jlpt-n5-kanji-listesi.md](jlpt-n5-kanji-listesi.md) | Tematik gruplanmış 108 temel N5 Kanji (On'yomi, Kun'yomi, radikal ipucu, örnek kelimeler) |
+| [jlpt-n4-kanji-listesi.md](jlpt-n4-kanji-listesi.md) | Tematik gruplanmış 166 temel N4 Kanji (seyahat, iletişim, toplum, doğa, düşünce) |
 | [jlpt-n4-n1-yol-haritasi.md](jlpt-n4-n1-yol-haritasi.md) | N4→N1 sayısal hedefler, sesbilimsel aileler (Keisei) ve sık karıştırılan Kanjiler |
 
 ---

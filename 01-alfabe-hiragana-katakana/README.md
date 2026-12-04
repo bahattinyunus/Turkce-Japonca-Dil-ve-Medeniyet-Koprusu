@@ -12,6 +12,7 @@ Bu modül, **JLPT N5'ten önceki ilk 1–3 haftalık** hazırlık aşamasını k
 | :--- | :--- | :--- |
 | [hiragana-rehberi.md](hiragana-rehberi.md) | 46 temel Hiragana, Dakuten/Handakuten, Yōon, Sokuon, Chōon, vuruş kuralları ve mnemonikler | 4–7 Gün |
 | [katakana-rehberi.md](katakana-rehberi.md) | 46 temel Katakana, yabancı ses kombinasyonları, uzatma çizgisi, Türkçe örnekler ve Wasei-eigo | 4–7 Gün |
+| [telaffuz-ve-vurgu-pitch-accent.md](telaffuz-ve-vurgu-pitch-accent.md) | Pitch Accent (4 perde deseni), eşsesli kelime ayrımları, `ん` telaffuzları ve ünlü sessizleşmesi | 2–3 Gün |
 | [alistirmalar-ve-yazim-calismasi.md](alistirmalar-ve-yazim-calismasi.md) | Okuma, ses ayrımı, Katakana çözümleme ve çözümlü pratikler | Sürekli Tekrar |
 
 ---

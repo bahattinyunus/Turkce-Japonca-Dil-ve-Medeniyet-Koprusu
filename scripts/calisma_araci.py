@@ -26,11 +26,19 @@ DECK_ALIASES: Dict[str, str] = {
     "hiragana": "01-hiragana-katakana.csv",
     "kana": "01-hiragana-katakana.csv",
     "kanji": "02-n5-temel-kanji.csv",
+    "n5kanji": "02-n5-temel-kanji.csv",
     "kelimeler": "03-n5-temel-kelimeler.csv",
     "kelime": "03-n5-temel-kelimeler.csv",
     "kaliplar": "04-gunluk-kaliplar-ve-edatlar.csv",
     "kalip": "04-gunluk-kaliplar-ve-edatlar.csv",
     "edatlar": "04-gunluk-kaliplar-ve-edatlar.csv",
+    "n4kanji": "05-n4-temel-kanji.csv",
+    "n4": "05-n4-temel-kanji.csv",
+    "deyimler": "06-yojijukugo-atasozleri-ve-yansimalar.csv",
+    "yojijukugo": "06-yojijukugo-atasozleri-ve-yansimalar.csv",
+    "atasozleri": "06-yojijukugo-atasozleri-ve-yansimalar.csv",
+    "yansimalar": "06-yojijukugo-atasozleri-ve-yansimalar.csv",
+    "sayaclar": "06-yojijukugo-atasozleri-ve-yansimalar.csv",
 }
 
 
@@ -137,6 +145,32 @@ def print_sample(cards: List[Dict[str, str]], deck_label: str, sample_size: int)
             print(f"    Örnek : {card['Ornek']}")
         if card.get("Etiket"):
             print(f"    Etiket: {card['Etiket']}")
+    print("-" * 72)
+
+
+def search_cards(query: str) -> None:
+    """Tüm CSV destelerinde büyük/küçük harf duyarsız arama yapar."""
+    needle = query.strip().lower()
+    if not needle:
+        print("Arama sorgusu boş olamaz.")
+        return
+
+    matches: List[Tuple[str, Dict[str, str]]] = []
+    for stem, path in discover_decks():
+        for card in load_deck(path):
+            haystack = " ".join(card.get(k, "") for k in ("Japonca", "Okunus", "Romaji", "Turkce", "Ornek", "Etiket")).lower()
+            if needle in haystack:
+                matches.append((stem, card))
+
+    print(f"🔎 Arama: '{query}' — {len(matches)} sonuç bulundu")
+    print("-" * 72)
+    for idx, (stem, card) in enumerate(matches[:30], start=1):
+        print(f"{idx:>2}. [{stem}] {format_jp_prompt(card)}")
+        print(f"    Anlam : {card['Turkce']}")
+        if card.get("Ornek"):
+            print(f"    Örnek : {card['Ornek']}")
+    if len(matches) > 30:
+        print(f"... ve {len(matches) - 30} ek sonuç daha.")
     print("-" * 72)
 
 
@@ -276,6 +310,11 @@ def build_parser() -> argparse.ArgumentParser:
         default=0,
         help="Etkileşimsiz modda rastgele N örnek kart basar.",
     )
+    parser.add_argument(
+        "--search",
+        default="",
+        help="Tüm destelerde Japonca, okunuş, romaji veya Türkçe anlam arar.",
+    )
     return parser
 
 
@@ -288,6 +327,9 @@ def main() -> int:
         return 0
     if args.stats:
         print_repo_stats()
+        return 0
+    if args.search:
+        search_cards(args.search)
         return 0
 
     try:

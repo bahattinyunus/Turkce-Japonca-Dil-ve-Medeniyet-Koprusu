@@ -20,7 +20,7 @@ DECK_DIR = REPO_ROOT / "04-kelime-ve-anki-desteleri" / "anki-desteleri"
 RADICALS_FILE = REPO_ROOT / "03-kanji-mimarisi" / "radikaller-rehberi.md"
 
 EXPECTED_CSV_HEADER = ["Japonca", "Okunus", "Romaji", "Turkce", "Ornek", "Etiket"]
-MIN_TOTAL_CARDS = 400
+MIN_TOTAL_CARDS = 650
 
 LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 RADICAL_ROW_PATTERN = re.compile(r"^\|\s*(\d+)\s*\|")

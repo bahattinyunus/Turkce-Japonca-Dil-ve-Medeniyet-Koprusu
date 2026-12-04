@@ -11,6 +11,7 @@ Bu modül; **Comprehensible Input (Anlaşılır Girdi)** yaklaşımıyla N5'ten 
 | Dosya | Kapsam |
 | :--- | :--- |
 | [seviyeli-okuma-metinleri.md](seviyeli-okuma-metinleri.md) | N5, N5-N4, N4 ve N3 seviyelerinde 4 özgün metin (Kanji + okunuş, sözlük, gramer notu, çeviri ve çözümlü sorular) |
+| [ileri-okuma-metinleri-n3-n2.md](ileri-okuma-metinleri-n3-n2.md) | N3–N2 seviyelerinde 3 ileri metin: *Washoku*, *Tokyo Camii* ve *Kaizen ile Dil Öğrenimi* |
 | [dinleme-podcast-ve-nhk-rehberi.md](dinleme-podcast-ve-nhk-rehberi.md) | NHK News Web Easy, Tadoku, seviye bazlı podcastler, Shadowing ve Yomitan + ASBPlayer iş akışı |
 
 ---

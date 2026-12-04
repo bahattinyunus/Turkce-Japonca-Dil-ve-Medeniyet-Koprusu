@@ -13,6 +13,8 @@ Bu modül, **JLPT N5'ten N1'e** kadar uzanan gramer mimarisini Türkçenin sözd
 | [edatlar-joshi-karsilastirmali.md](edatlar-joshi-karsilastirmali.md) | `は` vs `が`, `に` vs `で` vs `へ`, `を`, `から`, `まで`, `の`, `と`, `も`, cümle sonu edatları | N5 – N3 |
 | [fiil-gruplari-ve-cekimler.md](fiil-gruplari-ve-cekimler.md) | Godan, Ichidan, düzensiz fiiller, Te-formu, edilgen, ettirgen, yeterlilik ve şart kipleri | N5 – N2 |
 | [sifatlar-ve-cumle-yapilari.md](sifatlar-ve-cumle-yapilari.md) | `い` ve `な` sıfatları, `こ・そ・あ・ど` zamirleri, sıfat-fiil (relative) yan cümleler, verme-alma fiilleri | N5 – N3 |
+| [sayaclar-josushi-ve-zaman.md](sayaclar-josushi-ve-zaman.md) | Genel sayaçlar, 12 temel sayaç kategorisi (`人/本/枚/匹...`), saat, dakika ve düzensiz ay günleri | N5 – N4 |
+| [jlpt-n4-n3-gramer-kaliplari.md](jlpt-n4-n3-gramer-kaliplari.md) | 45+ temel N4–N3 gramer kalıbı (`そうだ/ようだ/らしい`, `ために/ように`, `ておく/てしまう`...) | N4 – N3 |
 | [keigo-saygi-dili.md](keigo-saygi-dili.md) | Uchi-Soto mantığı, Teineigo, Sonkeigo, Kenjōgo ve iş hayatı yazışmaları | N4 – N1 |
 
 ---
