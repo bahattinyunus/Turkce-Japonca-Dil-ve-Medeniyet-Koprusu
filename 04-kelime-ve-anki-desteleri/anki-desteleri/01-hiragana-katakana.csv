@@ -1,0 +1,93 @@
+Japonca,Okunus,Romaji,Turkce,Ornek,Etiket
+あ,あ,a,Hiragana 'a' sesi,あさ (asa - sabah),hiragana::unlu
+い,い,i,Hiragana 'i' sesi,いぬ (inu - köpek),hiragana::unlu
+う,う,u,Hiragana 'u' sesi,うみ (umi - deniz),hiragana::unlu
+え,え,e,Hiragana 'e' sesi,えき (eki - istasyon),hiragana::unlu
+お,お,o,Hiragana 'o' sesi,おちゃ (ocha - çay),hiragana::unlu
+か,か,ka,Hiragana 'ka' sesi,かさ (kasa - şemsiye),hiragana::k
+き,き,ki,Hiragana 'ki' sesi,き (ki - ağaç),hiragana::k
+く,く,ku,Hiragana 'ku' sesi,くるま (kuruma - araba),hiragana::k
+け,け,ke,Hiragana 'ke' sesi,けさ (kesa - bu sabah),hiragana::k
+こ,こ,ko,Hiragana 'ko' sesi,こども (kodomo - çocuk),hiragana::k
+さ,さ,sa,Hiragana 'sa' sesi,さくら (sakura - kiraz çiçeği),hiragana::s
+し,し,shi,Hiragana 'shi' sesi,しろ (shiro - beyaz),hiragana::s
+す,す,su,Hiragana 'su' sesi,すき (suki - sevmek),hiragana::s
+せ,せ,se,Hiragana 'se' sesi,せんせい (sensei - öğretmen),hiragana::s
+そ,そ,so,Hiragana 'so' sesi,そら (sora - gökyüzü),hiragana::s
+た,た,ta,Hiragana 'ta' sesi,たべる (taberu - yemek),hiragana::t
+ち,ち,chi,Hiragana 'chi' sesi,ちち (chichi - baba),hiragana::t
+つ,つ,tsu,Hiragana 'tsu' sesi,つき (tsuki - ay),hiragana::t
+て,て,te,Hiragana 'te' sesi,てがみ (tegami - mektup),hiragana::t
+と,と,to,Hiragana 'to' sesi,ともだち (tomodachi - arkadaş),hiragana::t
+な,な,na,Hiragana 'na' sesi,なまえ (namae - isim),hiragana::n
+に,に,ni,Hiragana 'ni' sesi,にほん (Nihon - Japonya),hiragana::n
+ぬ,ぬ,nu,Hiragana 'nu' sesi,ぬの (nuno - kumaş),hiragana::n
+ね,ね,ne,Hiragana 'ne' sesi,ねこ (neko - kedi),hiragana::n
+の,の,no,Hiragana 'no' sesi,のみもの (nomimono - içecek),hiragana::n
+は,は,ha,Hiragana 'ha' sesi (edatta 'wa'),はな (hana - çiçek),hiragana::h
+ひ,ひ,hi,Hiragana 'hi' sesi,ひと (hito - insan),hiragana::h
+ふ,ふ,fu,Hiragana 'fu' sesi,ふじさん (Fujisan - Fuji Dağı),hiragana::h
+へ,へ,he,Hiragana 'he' sesi (edatta 'e'),へや (heya - oda),hiragana::h
+ほ,ほ,ho,Hiragana 'ho' sesi,ほん (hon - kitap),hiragana::h
+ま,ま,ma,Hiragana 'ma' sesi,まち (machi - şehir),hiragana::m
+み,み,mi,Hiragana 'mi' sesi,みず (mizu - su),hiragana::m
+む,む,mu,Hiragana 'mu' sesi,むら (mura - köy),hiragana::m
+め,め,me,Hiragana 'me' sesi,め (me - göz),hiragana::m
+も,も,mo,Hiragana 'mo' sesi,もり (mori - orman),hiragana::m
+や,や,ya,Hiragana 'ya' sesi,やま (yama - dağ),hiragana::y
+ゆ,ゆ,yu,Hiragana 'yu' sesi,ゆき (yuki - kar),hiragana::y
+よ,よ,yo,Hiragana 'yo' sesi,よる (yoru - gece),hiragana::y
+ら,ら,ra,Hiragana 'ra' sesi,らいしゅう (raishū - gelecek hafta),hiragana::r
+り,り,ri,Hiragana 'ri' sesi,りょこう (ryokō - seyahat),hiragana::r
+る,る,ru,Hiragana 'ru' sesi,るす (rusu - evde olmama),hiragana::r
+れ,れ,re,Hiragana 're' sesi,れきし (rekishi - tarih),hiragana::r
+ろ,ろ,ro,Hiragana 'ro' sesi,ろく (roku - altı),hiragana::r
+わ,わ,wa,Hiragana 'wa' sesi,わたし (watashi - ben),hiragana::w
+を,を,o (wo),Hiragana 'o' nesne edatı,ほんをよむ (hon o yomu - kitap okumak),hiragana::w
+ん,ん,n,Hiragana genizsil 'n' sesi,にほん (Nihon - Japonya),hiragana::n_son
+ア,ア,a,Katakana 'a' sesi,アメリカ (Amerika),katakana::unlu
+イ,イ,i,Katakana 'i' sesi,イスタンブール (İstanbul),katakana::unlu
+ウ,ウ,u,Katakana 'u' sesi,ウェブサイト (veb sitesi),katakana::unlu
+エ,エ,e,Katakana 'e' sesi,エレベーター (asansör),katakana::unlu
+オ,オ,o,Katakana 'o' sesi,オレンジ (portakal),katakana::unlu
+カ,カ,ka,Katakana 'ka' sesi,カメラ (kamera),katakana::k
+キ,キ,ki,Katakana 'ki' sesi,キロ (kilo),katakana::k
+ク,ク,ku,Katakana 'ku' sesi,クラス (sınıf),katakana::k
+ケ,ケ,ke,Katakana 'ke' sesi,ケバブ (kebap),katakana::k
+コ,コ,ko,Katakana 'ko' sesi,コーヒー (kahve),katakana::k
+サ,サ,sa,Katakana 'sa' sesi,サッカー (futbol),katakana::s
+シ,シ,shi,Katakana 'shi' sesi,シャツ (gömlek),katakana::s
+ス,ス,su,Katakana 'su' sesi,スポーツ (spor),katakana::s
+セ,セ,se,Katakana 'se' sesi,セーター (kazak),katakana::s
+ソ,ソ,so,Katakana 'so' sesi,ソフトウェア (yazılım),katakana::s
+タ,タ,ta,Katakana 'ta' sesi,タクシー (taksi),katakana::t
+チ,チ,chi,Katakana 'chi' sesi,チーズ (peynir),katakana::t
+ツ,ツ,tsu,Katakana 'tsu' sesi,ツアー (tur),katakana::t
+テ,テ,te,Katakana 'te' sesi,テレビ (televizyon),katakana::t
+ト,ト,to,Katakana 'to' sesi,トルコ (Türkiye),katakana::t
+ナ,ナ,na,Katakana 'na' sesi,ナイフ (bıçak),katakana::n
+ニ,ニ,ni,Katakana 'ni' sesi,ニュース (haber),katakana::n
+ヌ,ヌ,nu,Katakana 'nu' sesi,ヌードル (noodle),katakana::n
+ネ,ネ,ne,Katakana 'ne' sesi,ネクタイ (kravat),katakana::n
+ノ,ノ,no,Katakana 'no' sesi,ノート (defter),katakana::n
+ハ,ハ,ha,Katakana 'ha' sesi,ハンバーガー (hamburger),katakana::h
+ヒ,ヒ,hi,Katakana 'hi' sesi,ヒント (ipucu),katakana::h
+フ,フ,fu,Katakana 'fu' sesi,フランス (Fransa),katakana::h
+ヘ,ヘ,he,Katakana 'he' sesi,ヘリコプター (helikopter),katakana::h
+ホ,ホ,ho,Katakana 'ho' sesi,ホテル (otel),katakana::h
+マ,マ,ma,Katakana 'ma' sesi,マンション (apartman dairesi),katakana::m
+ミ,ミ,mi,Katakana 'mi' sesi,ミルク (süt),katakana::m
+ム,ム,mu,Katakana 'mu' sesi,ムード (ruh hali),katakana::m
+メ,メ,me,Katakana 'me' sesi,メニュー (menü),katakana::m
+モ,モ,mo,Katakana 'mo' sesi,モデル (model),katakana::m
+ヤ,ヤ,ya,Katakana 'ya' sesi,ヤング (genç),katakana::y
+ユ,ユ,yu,Katakana 'yu' sesi,ユニーク (benzersiz),katakana::y
+ヨ,ヨ,yo,Katakana 'yo' sesi,ヨーロッパ (Avrupa),katakana::y
+ラ,ラ,ra,Katakana 'ra' sesi,ラジオ (radyo),katakana::r
+リ,リ,ri,Katakana 'ri' sesi,レストラン (restoran - Re),katakana::r
+ル,ル,ru,Katakana 'ru' sesi,ルール (kural),katakana::r
+レ,レ,re,Katakana 're' sesi,レモン (limon),katakana::r
+ロ,ロ,ro,Katakana 'ro' sesi,ロボット (robot),katakana::r
+ワ,ワ,wa,Katakana 'wa' sesi,ワイン (şarap / Wasei),katakana::w
+ヲ,ヲ,o (wo),Katakana 'o' sesi (nadir),ヲタク (otaku - nadir yazım),katakana::w
+ン,ン,n,Katakana genizsil 'n' sesi,レストラン (restoran),katakana::n_son

@@ -1,0 +1,157 @@
+Japonca,Okunus,Romaji,Turkce,Ornek,Etiket
+私,わたし,watashi,Ben,私は学生です。(Ben öğrenciyim.),kelime::n5::zamir
+あなた,あなた,anata,Sen / Siz,あなたの名前は何ですか。(Adınız nedir?),kelime::n5::zamir
+友達,ともだち,tomodachi,Arkadaş,友達と映画を見ます。(Arkadaşımla film izliyorum.),kelime::n5::insan
+家族,かぞく,kazoku,Aile,家族はトルコにいます。(Ailem Türkiye'de.),kelime::n5::insan
+父,ちち,chichi,Baba (kendi babam),父は会社員です。(Babam şirket çalışanı.),kelime::n5::aile
+お父さん,おとうさん,otōsan,Baba (hitap / başkasının babası),お父さんはお元気ですか。(Babanız iyi mi?),kelime::n5::aile
+母,はは,haha,Anne (kendi annem),母の料理は美味しいです。(Annemin yemeği lezzetlidir.),kelime::n5::aile
+お母さん,おかあさん,okāsan,Anne (hitap / başkasının annesi),お母さんに電話しました。(Annemi aradım.),kelime::n5::aile
+兄,あに,ani,Abi (kendi abim),兄は東京に住んでいます。(Abim Tokyo'da yaşıyor.),kelime::n5::aile
+姉,あね,ane,Abla (kendi ablam),姉は先生です。(Ablam öğretmen.),kelime::n5::aile
+先生,せんせい,sensei,"Öğretmen, hoca, doktor",田中先生は親切です。(Tanaka Hoca naziktir.),kelime::n5::meslek
+学生,がくせい,gakusei,Öğrenci,大学の学生です。(Üniversite öğrencisiyim.),kelime::n5::meslek
+会社員,かいしゃいん,kaishain,Şirket çalışanı,兄は会社員です。(Abim şirket çalışanı.),kelime::n5::meslek
+医者,いしゃ,isha,Doktor,病院に医者がいます。(Hastanede doktor var.),kelime::n5::meslek
+今日,きょう,kyō,Bugün,今日はいい天気ですね。(Bugün hava güzel değil mi?),kelime::n5::zaman
+昨日,きのう,kinō,Dün,昨日、本を読みました。(Dün kitap okudum.),kelime::n5::zaman
+明日,あした,ashita,Yarın,明日、京都に行きます。(Yarın Kyoto'ya gidiyorum.),kelime::n5::zaman
+毎日,まいにち,mainichi,Her gün,毎日日本語を勉強します。(Her gün Japonca çalışırım.),kelime::n5::zaman
+毎週,まいしゅう,maishū,Her hafta,毎週日曜日に休みます。(Her Pazar dinlenirim.),kelime::n5::zaman
+朝,あさ,asa,Sabah,朝7時に起きます。(Sabah 7'de kalkarım.),kelime::n5::zaman
+昼,ひる,hiru,Öğle,昼ご飯を食べましょう。(Öğle yemeği yiyelim.),kelime::n5::zaman
+夜,よる,yoru,Gece,夜11時に寝ます。(Gece 11'de uyurum.),kelime::n5::zaman
+今,いま,ima,Şimdi,今、何時ですか。(Şimdi saat kaç?),kelime::n5::zaman
+時間,じかん,jikan,"Zaman, saat",時間がありません。(Zamanım yok.),kelime::n5::zaman
+月曜日,げつようび,getsuyōbi,Pazartesi,月曜日から仕事です。(Pazartesiden itibaren iş var.),kelime::n5::gun
+火曜日,かようび,kayōbi,Salı,火曜日に会いましょう。(Salı günü buluşalım.),kelime::n5::gun
+水曜日,すいようび,suiyōbi,Çarşamba,水曜日は図書館に行きます。(Çarşamba kütüphaneye giderim.),kelime::n5::gun
+木曜日,もくようび,mokuyōbi,Perşembe,木曜日にテストがあります。(Perşembe sınav var.),kelime::n5::gun
+金曜日,きんようび,kin'yōbi,Cuma,金曜日の夜が楽しみです。(Cuma akşamını sabırsızlıkla bekliyorum.),kelime::n5::gun
+土曜日,どようび,doyōbi,Cumartesi,土曜日に買い物をします。(Cumartesi alışveriş yaparım.),kelime::n5::gun
+日曜日,にちようび,nichiyōbi,Pazar,日曜日は公園を散歩します。(Pazar parkta yürüyüş yaparım.),kelime::n5::gun
+家,いえ,ie,Ev,私の家は駅の近くです。(Evim istasyonun yakınında.),kelime::n5::yer
+部屋,へや,heya,Oda,この部屋は静かです。(Bu oda sessiz.),kelime::n5::yer
+学校,がっこう,gakkō,Okul,バスで学校に行きます。(Otobüsle okula giderim.),kelime::n5::yer
+大学,だいがく,daigaku,Üniversite,大学で歴史を勉強しています。(Üniversitede tarih okuyorum.),kelime::n5::yer
+図書館,としょかん,toshokan,Kütüphane,図書館で本を借りました。(Kütüphaneden kitap ödünç aldım.),kelime::n5::yer
+会社,かいしゃ,kaisha,Şirket,毎日9時に会社に行きます。(Her gün 9'da şirkete giderim.),kelime::n5::yer
+駅,eki,eki,Tren istasyonu,駅で友達を待ちます。(İstasyonda arkadaşımı beklerim.),kelime::n5::yer
+空港,くうこう,kūkō,Havalimanı,空港へ迎えに行きます。(Havalimanına karşılamaya gidiyorum.),kelime::n5::yer
+病院,びょういん,byōin,Hastane,風邪で病院に行きました。(Soğuk algınlığından hastaneye gittim.),kelime::n5::yer
+銀行,ぎんこう,ginkō,Banka,銀行でお金を下ろします。(Bankadan para çekiyorum.),kelime::n5::yer
+郵便局,ゆうびんきょく,yūbinkyoku,Postane,郵便局で切手を買います。(Postaneden pul alıyorum.),kelime::n5::yer
+公園,こうえん,kōen,Park,公園に桜が咲いています。(Parkta kiraz çiçekleri açmış.),kelime::n5::yer
+店,みせ,mise,"Dükkân, mağaza",あの店は安いです。(Şu dükkân ucuzdur.),kelime::n5::yer
+喫茶店,きっさてん,kissaten,Kafe,喫茶店でコーヒーを飲みます。(Kafede kahve içiyorum.),kelime::n5::yer
+ご飯,ごはん,gohan,"Pişmiş pirinç, öğün",朝ご飯を食べましたか。(Kahvaltı yaptın mı?),kelime::n5::yiyecek
+パン,パン,pan,Ekmek,パンとチーズが好きです。(Ekmek ve peyniri severim.),kelime::n5::yiyecek
+水,みず,mizu,Su,冷たい水をください。(Lütfen soğuk su verin.),kelime::n5::yiyecek
+お茶,おちゃ,ocha,Çay (yeşil çay),日本のお茶は美味しいです。(Japon çayı lezzetlidir.),kelime::n5::yiyecek
+紅茶,こうちゃ,kōcha,Siyah çay,トルコの紅茶を飲みます。(Türk siyah çayı içiyorum.),kelime::n5::yiyecek
+コーヒー,コーヒー,kōhī,Kahve,毎朝コーヒーを飲みます。(Her sabah kahve içerim.),kelime::n5::yiyecek
+牛乳,ぎゅうにゅう,gyūnyū,Süt,冷蔵庫に牛乳があります。(Buzdolabında süt var.),kelime::n5::yiyecek
+果物,くだもの,kudamono,Meyve,果物をたくさん食べます。(Çok meyve yerim.),kelime::n5::yiyecek
+野菜,yasai,yasai,Sebze,新鮮な野菜を買いました。(Taze sebze aldım.),kelime::n5::yiyecek
+肉,にく,niku,Et,肉より魚が好きです。(Etten çok balığı severim.),kelime::n5::yiyecek
+魚,さかな,sakana,Balık,日本の魚は新鮮です。(Japonya'nın balığı tazedir.),kelime::n5::yiyecek
+卵,たまご,tamago,Yumurta,卵を三つ買いました。(Üç yumurta aldım.),kelime::n5::yiyecek
+本,ほん,hon,Kitap,日本語の本を読んでいます。(Japonca kitap okuyorum.),kelime::n5::nesne
+辞書,じしょ,jisho,Sözlük,辞書で言葉の意味を調べます。(Sözlükte kelime anlamı ararım.),kelime::n5::nesne
+新聞,しんぶん,shinbun,Gazete,父は毎朝新聞を読みます。(Babam her sabah gazete okur.),kelime::n5::nesne
+手紙,てがみ,tegami,Mektup,友達に手紙を書きました。(Arkadaşıma mektup yazdım.),kelime::n5::nesne
+電話,でんわ,denwa,Telefon,後で電話します。(Sonra telefon ederim.),kelime::n5::nesne
+お金,おかね,okane,Para,お金が足りません。(Param yetmiyor.),kelime::n5::nesne
+時計,とけい,tokei,Saat,新しい時計を買いました。(Yeni bir saat aldım.),kelime::n5::nesne
+傘,かさ,kasa,Şemsiye,雨が降るので傘を持ちます。(Yağmur yağacağı için şemsiye alırım.),kelime::n5::nesne
+鞄,かばん,kaban,Çanta,鞄の中に鍵があります。(Çantanın içinde anahtar var.),kelime::n5::nesne
+靴,くつ,kutsu,Ayakkabı,玄関で靴を脱ぎます。(Girişte ayakkabımı çıkarırım.),kelime::n5::nesne
+電車,でんしゃ,densha,Tren,電車で会社に通います。(Trenle işe gider gelirim.),kelime::n5::ulasim
+地下鉄,ちかてつ,chikatetsu,Metro,地下鉄は便利です。(Metro kullanışlıdır.),kelime::n5::ulasim
+飛行機,ひこうき,hikōki,Uçak,飛行機で日本へ行きました。(Uçakla Japonya'ya gittim.),kelime::n5::ulasim
+自転車,jitensha,jitensha,Bisiklet,自転車で大学に行きます。(Bisikletle üniversiteye giderim.),kelime::n5::ulasim
+車,くるま,kuruma,Araba,父の車は白いです。(Babamın arabası beyaz.),kelime::n5::ulasim
+行く,いく,iku,Gitmek,来年日本へ行きたいです。(Gelecek yıl Japonya'ya gitmek istiyorum.),kelime::n5::fiil
+来る,くる,kuru,Gelmek,友達が家に来ました。(Arkadaşım eve geldi.),kelime::n5::fiil
+帰る,かえる,kaeru,Eve dönmek,5時に家へ帰ります。(Saat 5'te eve dönerim.),kelime::n5::fiil
+食べる,たべる,taberu,Yemek yemek,和食を食べてみたいです。(Japon yemeği denemek istiyorum.),kelime::n5::fiil
+飲む,のむ,nomu,İçmek,一緒にお茶を飲みましょう。(Birlikte çay içelim.),kelime::n5::fiil
+見る,みる,miru,"Görmek, izlemek",週末に映画を見ます。(Hafta sonu film izlerim.),kelime::n5::fiil
+聞く,きく,kiku,"Dinlemek, sormak",音楽を聞くのが好きです。(Müzik dinlemeyi severim.),kelime::n5::fiil
+話す,はなす,hanasu,Konuşmak,日本語を少しずつ話せます。(Azar azar Japonca konuşabiliyorum.),kelime::n5::fiil
+読む,よむ,yomu,Okumak,毎日ニュースを読みます。(Her gün haber okurum.),kelime::n5::fiil
+書く,かく,kaku,Yazmak,漢字をノートに書きます。(Kanjiyi deftere yazarım.),kelime::n5::fiil
+買う,かう,kau,Satın almak,本屋で辞書を買いました。(Kitapçıdan sözlük aldım.),kelime::n5::fiil
+起きる,おきる,okiru,"Uyanmak, kalkmak",毎朝6時に起きます。(Her sabah 6'da kalkarım.),kelime::n5::fiil
+寝る,ねる,neru,Uyumak,疲れたので早く寝ます。(Yorulduğum için erken uyuyacağım.),kelime::n5::fiil
+勉強する,べんきょうする,benkyō suru,Ders çalışmak,日本語を勉強しています。(Japonca çalışıyorum.),kelime::n5::fiil
+仕事する,しごとする,shigoto suru,Çalışmak (iş),在宅で仕事をしています。(Evden çalışıyorum.),kelime::n5::fiil
+待つ,まつ,matsu,Beklemek,ここで少し待ってください。(Lütfen burada biraz bekleyin.),kelime::n5::fiil
+会う,あう,au,"Buluşmak, karşılaşmak",明日駅で友達に会います。(Yarın istasyonda arkadaşımla buluşacağım.),kelime::n5::fiil
+作る,つくる,tsukuru,"Yapmak, üretmek",晩ご飯を作ります。(Akşam yemeği yapıyorum.),kelime::n5::fiil
+わかる,わかる,wakaru,Anlamak,先生の説明がよくわかりました。(Öğretmenin açıklamasını iyi anladım.),kelime::n5::fiil
+教える,おしえる,oshieru,"Öğretmek, söylemek",道を教えていただけますか。(Yolu tarif edebilir misiniz?),kelime::n5::fiil
+習う,ならう,narau,Öğrenmek (birinden),日本人に茶道を習いました。(Bir Japondan çay seremonisi öğrendim.),kelime::n5::fiil
+開ける,あける,akeru,Açmak,暑いので窓を開けます。(Sıcak olduğu için pencereyi açıyorum.),kelime::n5::fiil
+閉める,しめる,shimeru,Kapatmak,ドアを閉めてください。(Lütfen kapıyı kapatın.),kelime::n5::fiil
+入る,はいる,hairu,Girmek,部屋に入ってもいいですか。(Odaya girebilir miyim?),kelime::n5::fiil
+出る,でる,deru,Çıkmak,朝8時に家を出ます。(Sabah 8'de evden çıkarım.),kelime::n5::fiil
+乗る,のる,noru,Binmek (taşıta),次の電車に乗ります。(Sonraki trene bineceğim.),kelime::n5::fiil
+降りる,おりる,oriru,İnmek (taşıttan),渋谷駅で降ります。(Shibuya istasyonunda ineceğim.),kelime::n5::fiil
+歩く,あるく,aruku,Yürümek,家から駅まで歩きます。(Evden istasyona yürürüm.),kelime::n5::fiil
+走る,はしる,hashiru,Koşmak,毎朝公園を走ります。(Her sabah parkta koşarım.),kelime::n5::fiil
+泳ぐ,およぐ,oyogu,Yüzmek,夏に海で泳ぎます。(Yazın denizde yüzerim.),kelime::n5::fiil
+遊ぶ,あそぶ,asobu,"Oynamak, vakit geçirmek",休みの日に友達と遊びます。(Tatilde arkadaşlarla vakit geçiririm.),kelime::n5::fiil
+休む,やすむ,yasumu,"Dinlenmek, izin almak",今日は会社を休みます。(Bugün işten izin alıyorum.),kelime::n5::fiil
+住む,すむ,sumu,İkamet etmek / yaşamak,イスタンブールに住んでいます。(İstanbul'da yaşıyorum.),kelime::n5::fiil
+知る,しる,shiru,Bilmek / tanımak,日本の歴史を知っていますか。(Japon tarihini biliyor musunuz?),kelime::n5::fiil
+思う,おもう,omou,Düşünmek / sanmak,日本は美しいと思います。(Japonya'nın güzel olduğunu düşünüyorum.),kelime::n5::fiil
+使う,つかう,tsukau,Kullanmak,箸を使って食べます。(Yemek çubuğu kullanarak yerim.),kelime::n5::fiil
+持つ,もつ,motsu,"Tutmak, sahip olmak",パスポートを持っています。(Pasaportum yanımda.),kelime::n5::fiil
+洗う,あらう,arau,Yıkamak,食事の前に手を洗います。(Yemekten önce ellerimi yıkarım.),kelime::n5::fiil
+大きい,おおきい,ōkii,Büyük,とても大きい山ですね。(Ne kadar büyük bir dağ!),kelime::n5::sifat
+小さい,ちいさい,chiisai,Küçük,小さい猫がいます。(Küçük bir kedi var.),kelime::n5::sifat
+新しい,あたらしい,atarashii,Yeni,新しいパソコンを買いたいです。(Yeni bir bilgisayar almak istiyorum.),kelime::n5::sifat
+古い,ふるい,furui,Eski,京都には古いお寺が多いです。(Kyoto'da eski tapınaklar çoktur.),kelime::n5::sifat
+高い,たかい,takai,"Yüksek, pahalı",このカメラは少し高いです。(Bu kamera biraz pahalı.),kelime::n5::sifat
+安い,やすい,yasui,Ucuz,あのスーパーは野菜が安いです。(Şu süpermarkette sebze ucuz.),kelime::n5::sifat
+良い / いい,よい / いい,yoi / ii,İyi,天気がいいですね。(Hava güzel değil mi?),kelime::n5::sifat
+悪い,わるい,warui,Kötü,今日は体調が悪いです。(Bugün kendimi kötü hissediyorum.),kelime::n5::sifat
+美味しい,おいしい,oishii,Lezzetli,このお茶は本当に美味しいです。(Bu çay gerçekten lezzetli.),kelime::n5::sifat
+暑い,あつい,atsui,Sıcak (hava),夏はとても暑いです。(Yazın çok sıcaktır.),kelime::n5::sifat
+寒い,さむい,samui,Soğuk (hava),冬は雪が降って寒いです。(Kışın kar yağıp soğuk olur.),kelime::n5::sifat
+暖かい,あたたかい,atatakai,Ilık / sıcak,春は暖かくて気持ちいいです。(Bahar ılık ve ferahtır.),kelime::n5::sifat
+涼しい,すずしい,suzushii,Serin,秋の夜は涼しいです。(Sonbahar geceleri serindir.),kelime::n5::sifat
+面白い,おもしろい,omoshiroi,"İlginç, eğlenceli",日本の文化は面白いです。(Japon kültürü ilginçtir.),kelime::n5::sifat
+難しい,むずかしい,muzukashii,Zor,敬語は少し難しいです。(Keigo biraz zordur.),kelime::n5::sifat
+易しい,やさしい,yasashii,Kolay,この問題は易しいです。(Bu soru kolaydır.),kelime::n5::sifat
+優しい,やさしい,yasashii,"Nazik, şefkatli",日本人はとても優しいです。(Japonlar çok naziktir.),kelime::n5::sifat
+忙しい,いそがしい,isogashii,Meşgul / yoğun,今週は仕事が忙しいです。(Bu hafta işim yoğun.),kelime::n5::sifat
+楽しい,たのしい,tanoshii,Eğlenceli / keyifli,旅行はとても楽しかったです。(Seyahat çok keyifliydi.),kelime::n5::sifat
+近い,ちかい,chikai,Yakın,家から駅まで近いです。(Evden istasyona yakındır.),kelime::n5::sifat
+遠い,とおい,tōi,Uzak,空港はちょっと遠いです。(Havalimanı biraz uzak.),kelime::n5::sifat
+速い,はやい,hayai,Hızlı,新幹線はすごく速いです。(Shinkansen çok hızlıdır.),kelime::n5::sifat
+遅い,おそい,osoi,"Yavaş, geç",昨日は遅くまで勉強しました。(Dün geç saate kadar çalıştım.),kelime::n5::sifat
+好き,すき,suki,Sevilen / hoşa giden,私は日本料理が好きです。(Japon mutfağını severim.),kelime::n5::sifat
+嫌い,きらい,kirai,Sevilmeyen / nefret edilen,辛い食べ物は嫌いです。(Acı yemekleri sevmem.),kelime::n5::sifat
+静か,しずか,shizuka,"Sessiz, sakin",図書館の中は静かです。(Kütüphanenin içi sessizdir.),kelime::n5::sifat
+賑やか,にぎやか,nigiyaka,"Cıvıl cıvıl, kalabalık",渋谷はとても賑やかです。(Shibuya çok hareketlidir.),kelime::n5::sifat
+きれい,きれい,kirei,"Güzel, temiz",富士山はとてもきれいです。(Fuji Dağı çok güzeldir.),kelime::n5::sifat
+便利,べんり,benri,"Kullanışlı, pratik",このアプリはとても便利です。(Bu uygulama çok pratik.),kelime::n5::sifat
+元気,げんき,genki,"Sağlıklı, enerjik",お元気ですか。(Nasılsınız?),kelime::n5::sifat
+有名,ゆうめい,yūmei,Ünlü / meşhur,ここは有名な神社です。(Burası ünlü bir Şinto tapınağıdır.),kelime::n5::sifat
+親切,しんせつ,shinsetsu,"Nazik, yardımsever",町の人々は親切でした。(Kasaba halkı çok yardımseverdi.),kelime::n5::sifat
+大切,taisetsu,taisetsu,"Önemli, kıymetli",健康が一番大切です。(Sağlık en önemlisidir.),kelime::n5::sifat
+桜,さくら,sakura,Kiraz çiçeği,4月に桜が満開になります。(Nisan'da kiraz çiçekleri tam açar.),kelime::n5::kultur
+神社,じんじゃ,jinja,Şinto tapınağı,正月に神社へお参りします。(Yeni yılda tapınağı ziyaret ederiz.),kelime::n5::kultur
+お寺,おてら,otera,Budist mabedi,奈良に大きなお寺があります。(Nara'da büyük bir mabet var.),kelime::n5::kultur
+和食,わしょく,washoku,Geleneksel Japon mutfağı,和食は健康にいいです。(Japon mutfağı sağlığa iyidir.),kelime::n5::kultur
+着物,きもの,kimono,Geleneksel Japon giysisi,お祭りで着物を着ます。(Festivalde kimono giyeriz.),kelime::n5::kultur
+歴史,れきし,rekishi,Tarih,トルコと日本の歴史を学びます。(Türk-Japon tarihini öğreniyorum.),kelime::n5::kultur
+文化,ぶんか,bunka,Kültür,異なる文化を尊重します。(Farklı kültürlere saygı duyarız.),kelime::n5::kultur
+友情,ゆうじょう,yūjō,Dostluk,串本の友情を忘れません。(Kushimoto'daki dostluğu unutmayız.),kelime::n5::kultur
+礼儀,れいぎ,reigi,"Görgü, edep, nezaket",日本は礼儀を重んじる国です。(Japonya nezakete önem veren bir ülkedir.),kelime::n5::kultur
+真心,まごころ,magokoro,"İçtenlik, samimi kalp",真心で接することが大切です。(İçtenlikle yaklaşmak önemlidir.),kelime::n5::kultur
+努力,どりょく,doryoku,"Çaba, gayret",毎日の努力が実を結びます。(Her günkü çaba meyvesini verir.),kelime::n5::kultur
+言語,げんご,gengo,Dil (lisan),言語は文化の鏡です。(Dil kültürün aynasıdır.),kelime::n5::kultur
+翻訳,ほんやく,honyaku,Tercüme / çeviri,日本語からトルコ語へ翻訳します。(Japoncadan Türkçeye çeviri yapıyorum.),kelime::n5::kultur

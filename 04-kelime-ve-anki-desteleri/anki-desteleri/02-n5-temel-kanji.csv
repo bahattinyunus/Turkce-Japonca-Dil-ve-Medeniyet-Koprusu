@@ -1,0 +1,109 @@
+Japonca,Okunus,Romaji,Turkce,Ornek,Etiket
+一,"イチ / ひと(つ)",ichi / hitotsu,bir,一月 (ichigatsu - Ocak) / 一つ (hitotsu),kanji::n5::sayi
+二,"ニ / ふた(つ)",ni / futatsu,iki,二月 (nigatsu - Şubat) / 二人 (futari - 2 kişi),kanji::n5::sayi
+三,"サン / み(っつ)",san / mittsu,üç,三月 (sangatsu - Mart) / 三日 (mikka - ayın 3'ü),kanji::n5::sayi
+四,"シ / よ(っつ) / よん",shi / yottsu / yon,dört,四月 (shigatsu - Nisan) / 四つ (yottsu),kanji::n5::sayi
+五,"ゴ / いつ(つ)",go / itsutsu,beş,五月 (gogatsu - Mayıs) / 五分 (gofun - 5 dk),kanji::n5::sayi
+六,"ロク / む(っつ)",roku / muttsu,altı,六月 (rokugatsu - Haziran) / 六つ (muttsu),kanji::n5::sayi
+七,"シチ / なな(つ)",shichi / nanatsu,yedi,七月 (shichigatsu - Temmuz) / 七日 (nanoka),kanji::n5::sayi
+八,"ハチ / や(っつ)",hachi / yattsu,sekiz,八月 (hachigatsu - Ağustos) / 八百屋 (yaoya - manav),kanji::n5::sayi
+九,"キュウ / ク / ここの(つ)",kyū / ku / kokonotsu,dokuz,九月 (kugatsu - Eylül) / 九つ (kokonotsu),kanji::n5::sayi
+十,"ジュウ / とお",jū / tō,on,十月 (jūgatsu - Ekim) / 十分 (jūbun - yeterli),kanji::n5::sayi
+百,ヒャク,hyaku,yüz,百円 (hyaku-en - 100 yen),kanji::n5::sayi
+千,"セン / ち",sen / chi,bin,千円 (sen-en - 1000 yen),kanji::n5::sayi
+万,"マン / バン",man / ban,on bin,一万円 (ichiman-en - 10.000 yen),kanji::n5::sayi
+円,"エン / まる(い)",en / marui,"yen, daire, yuvarlak",百円 (hyaku-en) / 円い (marui),kanji::n5::sayi
+半,"ハン / なか(ば)",han / nakaba,"yarı, buçuk",半分 (hanbun - yarım) / 三時半 (3:30),kanji::n5::sayi
+日,"ニチ / ジツ / ひ",nichi / jitsu / hi,"gün, güneş",日本 (Nihon - Japonya) / 毎日 (mainichi),kanji::n5::zaman
+月,"ゲツ / ガツ / つき",getsu / gatsu / tsuki,"ay, kamer",月曜日 (getsuyōbi - Pazartesi),kanji::n5::zaman
+火,"カ / ひ",ka / hi,"ateş, Salı",火曜日 (kayōbi - Salı) / 火山 (kazan - volkan),kanji::n5::zaman
+水,"スイ / みず",sui / mizu,"su, Çarşamba",水曜日 (suiyōbi - Çarşamba) / 水 (mizu),kanji::n5::zaman
+木,"モク / ボク / き",moku / boku / ki,"ağaç, odun, Perşembe",木曜日 (mokuyōbi - Perşembe) / 大木 (taiboku),kanji::n5::zaman
+金,"キン / コン / かね",kin / kon / kane,"altın, para, Cuma",金曜日 (kin'yōbi - Cuma) / お金 (okane),kanji::n5::zaman
+土,"ド / ト / つち",do / to / tsuchi,"toprak, Cumartesi",土曜日 (doyōbi - Cumartesi) / 土地 (tochi),kanji::n5::zaman
+年,"ネン / とし",nen / toshi,yıl,今年 (kotoshi - bu yıl) / 来年 (rainen),kanji::n5::zaman
+時,"ジ / とき",ji / toki,"saat, zaman",時間 (jikan - zaman) / 時々 (tokidoki - bazen),kanji::n5::zaman
+分,"フン / ブン / わ(かる)",fun / bun / wakaru,"dakika, parça, anlamak",五分 (gofun - 5 dk) / 自分 (jibun - kendim),kanji::n5::zaman
+今,"コン / キン / いま",kon / kin / ima,şimdi,今日 (kyō - bugün) / 今週 (konshū),kanji::n5::zaman
+週,シュウ,shū,hafta,先週 (senshū - geçen hafta) / 週末 (shūmatsu),kanji::n5::zaman
+毎,"マイ / ごと",mai / goto,her,毎日 (mainichi - her gün) / 毎週 (maishū),kanji::n5::zaman
+先,"セン / さき",sen / saki,"önceki, uç, ileri",先生 (sensei - öğretmen) / 先月 (sengetsu),kanji::n5::zaman
+午,"ゴ / うま",go / uma,öğle,午前 (gozen - öğleden önce) / 午後 (gogo),kanji::n5::zaman
+山,"サン / やま",san / yama,dağ,富士山 (Fujisan - Fuji Dağı),kanji::n5::doga
+川,"セン / かわ",sen / kawa,nehir,川口 (kawaguchi - nehir ağzı),kanji::n5::doga
+田,"デン / た",den / ta,pirinç tarlası,水田 (suiden) / 田中 (Tanaka),kanji::n5::doga
+天,"テン / あめ",ten / ame,"gök, cennet",天気 (tenki - hava durumu) / 天国 (tengoku),kanji::n5::doga
+気,"キ / ケ",ki / ke,"ruh, hava, enerji",元気 (genki - dinç) / 電気 (denki - elektrik),kanji::n5::doga
+雨,"ウ / あめ",u / ame,yağmur,大雨 (ōame - sağanak),kanji::n5::doga
+電,デン,den,"elektrik, yıldırım",電話 (denwa - telefon) / 電車 (densha - tren),kanji::n5::doga
+花,"カ / はな",ka / hana,çiçek,花見 (hanami - çiçek seyri) / 花火 (hanabi),kanji::n5::doga
+空,"クウ / そら / から",kū / sora / kara,"gökyüzü, boş",空港 (kūkō - havalimanı) / 青空 (aozora),kanji::n5::doga
+上,"ジョウ / うえ / あ(がる)",jō / ue / agaru,"üst, yukarı, çıkmak",上手 (jōzu - maharetli) / 机の上 (masanın üstü),kanji::n5::yon
+下,"カ / ゲ / した / さ(がる)",ka / ge / shita / sagaru,"alt, aşağı, inmek",地下鉄 (chikatetsu - metro) / 下手 (heta),kanji::n5::yon
+中,"チュウ / なか",chū / naka,"orta, iç",中国 (Chūgoku - Çin) / 一日中 (gün boyu),kanji::n5::yon
+外,"ガイ / ゲ / そと",gai / ge / soto,"dış, yabancı",外国 (gaikoku - yabancı ülke) / 外食 (gaishoku),kanji::n5::yon
+左,"サ / ひだり",sa / hidari,sol,左手 (hidarite - sol el) / 左右 (sayū - sağ sol),kanji::n5::yon
+右,"ウ / ユウ / みぎ",u / yū / migi,sağ,右側 (migigawa - sağ taraf),kanji::n5::yon
+東,"トウ / ひがし",tō / higashi,doğu,東京 (Tōkyō) / 中東 (Chūtō - Orta Doğu),kanji::n5::yon
+西,"セイ / サイ / にし",sei / sai / nishi,batı,西洋 (seiyō - Batı) / 関西 (Kansai),kanji::n5::yon
+南,"ナン / みなみ",nan / minami,güney,南口 (minamiguchi - güney çıkışı),kanji::n5::yon
+北,"ホク / きた",hoku / kita,kuzey,北海道 (Hokkaidō) / 南北 (nanboku),kanji::n5::yon
+前,"ゼン / まえ",zen / mae,"ön, önce",名前 (namae - isim) / 午前 (öğleden önce),kanji::n5::yon
+後,"ゴ / コウ / うし(ろ) / あと",go / kō / ushiro / ato,"arka, sonra",後ろ (ushiro - arka) / 午後 (öğleden sonra),kanji::n5::yon
+間,"カン / ケン / あいだ / ま",kan / ken / aida / ma,"ara, süre, boşluk",時間 (jikan - zaman) / 人間 (ningen - insan),kanji::n5::yon
+人,"ジン / ニン / ひと",jin / nin / hito,"insan, kişi",日本人 (Nihonjin) / 一人 (hitori - 1 kişi),kanji::n5::insan
+男,"ダン / ナン / おとこ",dan / nan / otoko,erkek,男性 (dansei - erkek) / 男の子 (erkek çocuk),kanji::n5::insan
+女,"ジョ / ニョ / おんな",jo / nyo / onna,kadın,女性 (josei - kadın) / 女の子 (kız çocuk),kanji::n5::insan
+子,"シ / ス / こ",shi / su / ko,çocuk,子供 (kodomo - çocuk),kanji::n5::insan
+父,"フ / ちち",fu / chichi,baba,お父さん (otōsan - baba) / 父母 (fubo - ebeveyn),kanji::n5::insan
+母,"ボ / はは",bo / haha,anne,お母さん (okāsan - anne) / 母国 (bokoku - anavatan),kanji::n5::insan
+友,"ユウ / とも",yū / tomo,arkadaş,友達 (tomodachi - arkadaş) / 親友 (shin'yū),kanji::n5::insan
+目,"モク / め",moku / me,göz,目的 (mokuteki - amaç),kanji::n5::insan
+口,"コウ / ク / くち",kō / ku / kuchi,"ağız, giriş",入口 (iriguchi - giriş) / 出口 (deguchi - çıkış),kanji::n5::insan
+耳,"ジ / みみ",ji / mimi,kulak,耳鼻科 (jibika - KBB),kanji::n5::insan
+手,"シュ / て",shu / te,el,手紙 (tegami - mektup) / 上手 (jōzu),kanji::n5::insan
+足,"ソク / あし / た(りる)",soku / ashi / tariru,"ayak, bacak, yetmek",足音 (ashioto - ayak sesi) / 遠足 (ensoku),kanji::n5::insan
+名,"メイ / ミョウ / な",mei / myō / na,"isim, ün",名前 (namae - ad) / 有名 (yūmei - ünlü),kanji::n5::insan
+力,"リョク / リキ / ちから",ryoku / riki / chikara,"güç, kuvvet",協力 (kyōryoku - iş birliği) / 努力 (doryoku),kanji::n5::insan
+何,"カ / なに / なん",ka / nani / nan,"ne, kaç",何時 (nanji - saat kaç) / 何人 (nannin),kanji::n5::insan
+自,"ジ / シ / みずか(ら)",ji / shi / mizukara,kendi,自分 (jibun - kendim) / 自転車 (jitensha - bisiklet),kanji::n5::insan
+学,"ガク / まな(ぶ)",gaku / manabu,"öğrenim, bilim",学生 (gakusei - öğrenci) / 大学 (daigaku),kanji::n5::toplum
+校,コウ,kō,okul,学校 (gakkō - okul) / 高校 (kōkō - lise),kanji::toplum
+生,"セイ / ショウ / い(きる)",sei / shō / ikiru,"yaşam, doğmak, çiğ",先生 (sensei) / 誕生日 (tanjōbi - doğum günü),kanji::toplum
+国,"コク / くに",koku / kuni,"ülke, devlet",外国 (gaikoku - yabancı ülke) / 国語 (kokugo),kanji::toplum
+語,"ゴ / かた(る)",go / kataru,"dil, söz",日本語 (Nihongo) / トルコ語 (Torukogo),kanji::toplum
+本,"ホン / もと",hon / moto,"kitap, kök, esas",日本 (Nihon) / 本屋 (hon'ya - kitapçı),kanji::toplum
+車,"シャ / くるま",sha / kuruma,"araba, tekerlek",電車 (densha - tren) / 自動車 (jidōsha),kanji::toplum
+駅,エキ,eki,istasyon,東京駅 (Tōkyō-eki) / 駅前 (ekimae),kanji::toplum
+店,"テン / みせ",ten / mise,"dükkân, mağaza",喫茶店 (kissaten - kafe) / 店員 (ten'in),kanji::toplum
+社,"シャ / やしろ",sha / yashiro,"şirket, tapınak",会社 (kaisha - şirket) / 神社 (jinja),kanji::toplum
+道,"ドウ / トウ / みち",dō / tō / michi,"yol, yöntem",武士道 (Bushidō) / 茶道 (Sadō - çay yolu),kanji::toplum
+門,"モン / かど",mon / kado,büyük kapı,専門 (senmon - uzmanlık) / 正門 (seimon),kanji::toplum
+魚,"ギョ / うお / さかな",gyo / uo / sakana,balık,金魚 (kingyo - Japon balığı) / 魚屋 (sakanaya),kanji::toplum
+茶,"チャ / サ",cha / sa,çay,お茶 (ocha - çay) / 紅茶 (kōcha - siyah çay),kanji::toplum
+行,"コウ / ギョウ / い(く)",kō / gyō / iku,"gitmek, satır",旅行 (ryokō - seyahat) / 銀行 (ginkō - banka),kanji::fiil
+来,"ライ / く(る)",rai / kuru,gelmek,来週 (raishū - gelecek hafta) / 将来 (shōrai),kanji::fiil
+帰,"キ / かえ(る)",ki / kaeru,eve dönmek,帰国 (kikoku - ülkeye dönüş),kanji::fiil
+入,"ニュウ / はい(る) / い(れる)",nyū / hairu / ireru,"girmek, koymak",入口 (iriguchi - giriş) / 入学 (nyūgaku),kanji::fiil
+出,"シュツ / で(る) / だ(す)",shutsu / deru / dasu,"çıkmak, çıkarmak",出口 (deguchi - çıkış) / 出発 (shuppatsu),kanji::fiil
+見,"ケン / み(る)",ken / miru,"görmek, bakmak",見学 (kengaku) / 意見 (iken - fikir),kanji::fiil
+聞,"ブン / モン / き(く)",bun / mon / kiku,"duymak, dinlemek, sormak",新聞 (shinbun - gazete) / 聞き取り (dinleme),kanji::fiil
+読,"ドク / よ(む)",doku / yomu,okumak,読書 (dokusho) / 読み方 (yomikata),kanji::fiil
+書,"ショ / か(く)",sho / kaku,yazmak,図書館 (toshokan - kütüphane) / 辞書 (jisho - sözlük),kanji::fiil
+話,"ワ / はな(す)",wa / hanasu,"konuşmak, hikâye",電話 (denwa - telefon) / 会話 (kaiwa - sohbet),kanji::fiil
+食,"ショク / た(べる)",shoku / taberu,yemek yemek,食事 (shokuji - öğün) / 日本食 (Nihonshoku),kanji::fiil
+飲,"イン / の(む)",in / nomu,içmek,飲み物 (nomimono - içecek),kanji::fiil
+買,"バイ / か(う)",bai / kau,satın almak,買い物 (kaimono - alışveriş),kanji::fiil
+休,"キュウ / やす(む)",kyū / yasumu,"dinlenmek, tatil",休み (yasumi - tatil) / 昼休み (öğle arası),kanji::fiil
+立,"リツ / た(つ)",ritsu / tatsu,ayakta durmak,立派 (rippa - görkemli) / 国立 (kokuritsu),kanji::fiil
+会,"カイ / あ(う)",kai / au,"buluşmak, dernek",会社 (kaisha - şirket) / 会話 (kaiwa - diyalog),kanji::fiil
+大,"ダイ / タイ / おお(きい)",dai / tai / ōkii,büyük,大学 (daigaku) / 大切 (taisetsu - önemli),kanji::sifat
+小,"ショウ / ちい(さい) / こ",shō / chiisai / ko,küçük,小学校 (shōgakkō - ilkokul) / 小説 (shōsetsu - roman),kanji::sifat
+高,"コウ / たか(い)",kō / takai,"yüksek, pahalı",高校 (kōkō - lise) / 最高 (saikō - en iyi),kanji::sifat
+安,"アン / やす(い)",an / yasui,"ucuz, huzur",安全 (anzen - güvenlik) / 安心 (anshin - iç huzuru),kanji::sifat
+新,"シン / あたら(しい)",shin / atarashii,yeni,新聞 (shinbun - gazete) / 新年 (yeni yıl),kanji::sifat
+古,"コ / ふる(い)",ko / furui,eski,中古 (chūko - ikinci el) / 古典 (koten - klasik),kanji::sifat
+長,"チョウ / なか(い) / なが(い)",chō / nagai,"uzun, başkan",社長 (shachō - şirket başkanı),kanji::sifat
+白,"ハク / しろ(い)",haku / shiroi,beyaz,白鳥 (hakuchō - kuğu) / 面白い (omoshiroi - ilginç),kanji::sifat
+多,"タ / おお(い)",ta / ōi,"çok, fazla",多い (ōi - çok) / 多分 (tabun - belki),kanji::sifat
+少,"ショウ / すく(ない) / すこ(し)",shō / sukunai / sukoshi,"az, biraz",少し (sukoshi - biraz) / 少女 (shōjo),kanji::sifat

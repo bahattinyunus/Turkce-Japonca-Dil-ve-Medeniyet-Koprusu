@@ -1,0 +1,62 @@
+Japonca,Okunus,Romaji,Turkce,Ornek,Etiket
+は,は,wa,"Konu belirteci (...ise / ...gelince)",私は学生です。(Ben öğrenciyim.),edat::joshi
+が,が,ga,Özne belirteci (vurgulu / yeni bilgi),雨が降っています。(Yağmur yağıyor.),edat::joshi
+を,を,o,"Belirtme hali (-i / -ı / -u / -ü)",本を読みます。(Kitabı okuyorum.),edat::joshi
+に,に,ni,"Yönelme (-e), statik bulunma (-de), kesin zaman",東京に行きます。(Tokyo'ya gidiyorum.),edat::joshi
+で,で,de,"Eylem yeri (-de), vasıta/araç (ile)",図書館で勉強します。(Kütüphanede çalışıyorum.),edat::joshi
+へ,へ,e,Yönelme (-e doğru),日本へようこそ。(Japonya'ya hoş geldiniz.),edat::joshi
+から,から,kara,"Ayrılma (-den), sebep (-diği için)",アンカラから来ました。(Ankara'dan geldim.),edat::joshi
+まで,まで,made,Bitiş sınırı (-e kadar),5時まで働きます。(5'e kadar çalışıyorum.),edat::joshi
+の,の,no,"İlgi / tamlayan (-in / -ın)",日本の文化 (Japonya'nın kültürü),edat::joshi
+と,と,to,"Tam liste (ve), birlikte (ile), alıntı (diye)",友達と行きます。(Arkadaşımla gidiyorum.),edat::joshi
+や,や,ya,Örneklemeli liste (...ve ...gibi),本やペンがあります。(Kitap ve kalem gibi şeyler var.),edat::joshi
+も,も,mo,"Dahil etme (de / da / bile)",私も日本人ではありません。(Ben de Japon değilim.),edat::joshi
+か,か,ka,Soru edatı (mi / mı) veya 'veya',これは何ですか。(Bu nedir?),edat::joshi
+ね,ね,ne,"Empati / onay arayışı (değil mi?)",いい天気ですね。(Güzel hava değil mi?),edat::joshi
+よ,よ,yo,"Yeni bilgi / vurgu (bak / bilesin)",ここは静かですよ。(Burası çok sessizdir bak.),edat::joshi
+よね,よね,yone,"Hafif teyit (...öyle değil mi?)",明日は休みですよね。(Yarın tatil değil mi?),edat::joshi
+より,より,yori,Karşılaştırma (-den daha),バスより電車が速いです。(Tren otobüsten hızlıdır.),edat::joshi
+だけ,だけ,dake,Sınırlama (sadece),水だけ飲みます。(Sadece su içerim.),edat::joshi
+しか〜ない,しか〜ない,shika ... nai,-den başka ... yok (sadece - olumsuzla),日本語が少ししか話せません。(Sadece biraz Japonca konuşabiliyorum.),edat::joshi
+おはようございます,おはようございます,ohayō gozaimasu,Günaydın (kibar),先生、おはようございます。(Günaydın hocam.),kalip::selam
+こんにちは,こんにちは,konnichiwa,Merhaba / İyi günler,皆さん、こんにちは。(Herkese merhaba.),kalip::selam
+こんばんは,こんばんは,konbanwa,İyi akşamlar,こんばんは、お疲れ様です。(İyi akşamlar kolay gelsin.),kalip::selam
+おやすみなさい,おやすみなさい,oyasuminasai,İyi geceler,また明日、おやすみなさい。(Yarın görüşürüz iyi geceler.),kalip::selam
+はじめまして,はじめまして,hajimemashite,Tanıştığımıza memnun oldum,はじめまして、ユヌスと申します。(Memnun oldum ben Yunus.),kalip::selam
+よろしくお願いします,よろしくおねがいします,yoroshiku onegaishimasu,"Memnun oldum / Desteğinizi beklerim",今後ともよろしくお願いします。(Bundan sonra da iyi iş birliği dilerim.),kalip::selam
+お元気ですか,おげんきですか,ogenki desu ka,Nasılsınız?,お久しぶりです。お元気ですか。(Görüşmeyeli uzun zaman oldu nasılsınız?),kalip::selam
+おかげさまで,おかげさまで,okagesama de,Sayenizde (şükür iyiyim),おかげさまで元気です。(Sayenizde iyiyim.),kalip::selam
+ありがとうございます,ありがとうございます,arigatō gozaimasu,Çok teşekkür ederim,ご親切にありがとうございます。(Nezaketiniz için çok teşekkürler.),kalip::nezaket
+どういたしまして,どういたしまして,dō itashimashite,Rica ederim / Bir şey değil,A: ありがとう。 B: どういたしまして。,kalip::nezaket
+すみません,すみません,sumimasen,"Affedersiniz / Bakar mısınız / Çok zahmet oldu",すみません、駅はどこですか。(Affedersiniz istasyon nerede?),kalip::nezaket
+ごめんなさい,ごめんなさい,gomen nasai,Özür dilerim (samimi),遅れてごめんなさい。(Geç kaldığım için özür dilerim.),kalip::nezaket
+申し訳ございません,もうしわけございません,mōshiwake gozaimasen,Çok özür dilerim (resmi / iş),ご迷惑をおかけして申し訳ございません。(Rahatsızlık için çok özür dileriz.),kalip::nezaket
+失礼します,しつれいします,shitsurei shimasu,Müsaadenizle / Rahatsız ediyorum,お先に失礼します。(İzninizle önden çıkıyorum.),kalip::nezaket
+お疲れ様です,おつかれさまです,otsukaresama desu,"Ellerinize sağlık / Kolay gelsin",今日も一日お疲れ様でした。(Bugün de ellerinize sağlık.),kalip::nezaket
+ただいま,ただいま,tadaima,Ben geldim (eve dönüşte),ただいま帰りました。(Ben geldim.),kalip::ev
+おかえりなさい,おかえりなさい,okaerinasai,Hoş geldin (eve dönene),おかえりなさい。お疲れ様。(Hoş geldin yorulmuşsun.),kalip::ev
+いってきます,いってきます,ittekimasu,Ben çıkıyorum (gidip geleceğim),じゃあ、学校にいってきます。(Hadi ben okula gidiyorum.),kalip::ev
+いってらっしゃい,いってらっしゃい,itterasshai,Güle güle git,気をつけていってらっしゃい。(Dikkatli git.),kalip::ev
+お邪魔します,おじゃまします,ojama shimasu,Rahatsız ediyorum (misafirliğe girerken),お邪魔します。素敵な家ですね。(Rahatsız ediyorum ne güzel bir ev!),kalip::ev
+いただきます,いただきます,itadakimasu,Afiyet olsun / Şükranla kabul ediyorum (yemek öncesi),いただきます！美味しそうですね。(Afiyet olsun çok lezzetli görünüyor.),kalip::yemek
+ごちそうさまでした,ごちそうさまでした,gochisōsama deshita,Ellerinize sağlık (yemek sonrası),ごちそうさまでした。とても美味しかったです。(Ellerinize sağlık çok lezzetliydi.),kalip::yemek
+これ、いくらですか,これ、いくらですか,kore ikura desu ka,Bu ne kadar?,すみません、この鞄はいくらですか。(Affedersiniz bu çanta ne kadar?),kalip::alisveris
+これをください,これをください,kore o kudasai,Lütfen bunu verin / Bundan alayım,このお茶を二つください。(Bu çaydan iki tane alayım.),kalip::alisveris
+お会計をお願いします,おかいけいをおねがいします,okaikei o onegaishimasu,Hesabı rica edebilir miyim?,すみません、お会計をお願いします。(Affedersiniz hesabı alabilir miyiz?),kalip::alisveris
+〜はどこですか,〜はどこですか,... wa doko desu ka,... nerede?,トイレはどこですか。(Tuvalet nerede?),kalip::ulasim
+わかりました,わかりました,wakarimashita,Anladım,はい、よくわかりました。(Evet gayet iyi anladım.),kalip::iletisim
+わかりません,わかりません,wakarimasen,Anlamıyorum / Bilmiyorum,すみません、意味がわかりません。(Özür dilerim anlamını bilmiyorum.),kalip::iletisim
+もう一度お願いします,もういちどおねがいします,mō ichido onegaishimasu,Lütfen bir kez daha,すみません、もう一度お願いします。(Affedersiniz bir kez daha lütfen.),kalip::iletisim
+ゆっくり話してください,ゆっくりはなしてください,yukkuri hanashite kudasai,Lütfen yavaş konuşun,もう少しゆっくり話してください。(Lütfen biraz daha yavaş konuşun.),kalip::iletisim
+大丈夫です,だいじょうぶです,daijōbu desu,"Sorun yok / İyiyim / Gerek yok",袋は大丈夫です。(Poşete gerek yok.),kalip::iletisim
+助けてください,たすけてください,tasukete kudasai,Lütfen yardım edin,誰か助けてください！(Birisi yardım etsin!),kalip::acil
+おめでとうございます,おめでとうございます,omedetō gozaimasu,Tebrik ederim / Kutlu olsun,お誕生日おめでとうございます。(Doğum gününüz kutlu olsun.),kalip::sosyal
+気をつけてください,きをつけてください,ki o tsukete kudasai,Lütfen dikkat edin,帰りは気をつけてくださいね。(Dönerken dikkatli olun.),kalip::sosyal
+お大事に,おだいじに,odaiji ni,Geçmiş olsun,お風邪ですか。お大事に。(Üşüttünüz mü? Geçmiş olsun.),kalip::sosyal
+しょうがない,しょうがない,shō ga nai,Yapacak bir şey yok / Kader,雨だからしょうがないね。(Yağmur yağdığı için yapacak bir şey yok.),kalip::kultur
+もったいない,もったいない,mottainai,İsraf / Yazık (emeğe/nimete saygı),食べ物を捨てるのはもったいないです。(Yemeği atmak israftır.),kalip::kultur
+頑張ってください,がんばってください,ganbatte kudasai,Başarılar / Gayret edin,日本語の勉強、頑張ってください！(Japonca çalışmanızda başarılar!),kalip::kultur
+お世話になっております,おせわになっております,osewa ni natte orimasu,Değerli destekleriniz için teşekkürler (iş açılışı),いつも大変お世話になっております。(Her zamanki desteğiniz için teşekkür ederiz.),kalip::is
+お待たせしました,おまたせしました,omatase shimashita,Beklettiğim için özür dilerim,大変お待たせいたしました。(Çok beklettik özür dileriz.),kalip::is
+いらっしゃいませ,いらっしゃいませ,irasshaimase,Hoş geldiniz (mağaza/restoran),いらっしゃいませ！何名様ですか。(Hoş geldiniz kaç kişisiniz?),kalip::is
+ちょっと難しいですね,ちょっとむずかしいですね,chotto muzukashii desu ne,"Biraz zor görünüyor (kibar ret)",その日はちょっと難しいですね。(O gün biraz zor görünüyor.),kalip::kultur
