@@ -452,3 +452,7 @@ Bu depo, Türkçe konuşan topluluk için açık kaynaklı bir bilgi ve kültür
 
 ### 📄 Lisans
 Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır. Eğitim, araştırma ve kişisel gelişim amacıyla özgürce kullanabilir, dağıtabilir ve geliştirebilirsiniz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
