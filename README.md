@@ -457,33 +457,6 @@ Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır. Eğitim, araştır
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
-
-<h3>🇹🇷🇯🇵 Türkçe-Japonca Dil ve Medeniyet Köprüsü (Turkce-Japonca-Dil-ve-Medeniyet-Koprusu) — KÜLTÜR &amp; ARAŞTIRMA</h3>
-
-<p>
-  <i>Kültür, tarih ve düşünce mirasını teknolojiyle buluşturan araştırma projesi.</i>
-</p>
-
-<p>
-  <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ENGINEERING-0B1F3A?style=for-the-badge" alt="Arat Dynamics Engineering" />
-  </a>
-  <a href="https://github.com/bahattinyunus/Turkce-Japonca-Dil-ve-Medeniyet-Koprusu#readme">
-    <img src="https://img.shields.io/badge/PROJECT%20FOCUS-K%C3%9CLT%C3%9CR%20%26%20ARA%C5%9ETIRMA-C8102E?style=for-the-badge" alt="PROJECT FOCUS: KÜLTÜR & ARAŞTIRMA" />
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/OPEN_SOURCE-ARAT_DYNAMICS-1E293B?style=for-the-badge" alt="Open source by Arat Dynamics" />
-  </a>
-</p>
-
-<p>
-  <strong>Building What Comes Next</strong><br/>
-  <sub>Tasarım &amp; Mühendislik: <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> &nbsp;·&nbsp; <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a></sub>
-</p>
-
-<p>
-  <sub><a href="https://github.com/bahattinyunus/Turkce-Japonca-Dil-ve-Medeniyet-Koprusu#readme">↑ Başa Dön</a></sub>
-</p>
-
+<sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · Tasarım &amp; Mühendislik · <a href="#readme">↑ Başa Dön</a></sub>
 </div>
 <!-- /ARAT-DYNAMICS-BRAND -->
